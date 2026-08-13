@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Check, Mail, Menu, Phone, X, MapPin } from "lucide-react";
 import founder from "@/assets/founder.jpg.asset.json";
+import stamps from "@/assets/stamps.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
