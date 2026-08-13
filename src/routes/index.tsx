@@ -278,6 +278,16 @@ function Stamps() {
         Do you want a <span className="text-brand-red">stamp?</span>
       </h2>
       <div className="mt-3 h-1 w-20 surface-red rounded-full" />
+
+      <div className="mt-12 overflow-hidden rounded-[2rem] border border-border bg-white shadow-elegant">
+        <img
+          src={stamps.url}
+          alt="Company stamps: self-inking stamp with date for N$800 and standard company stamp without date for N$600"
+          className="h-auto w-full object-contain"
+          loading="lazy"
+        />
+      </div>
+
       <div className="mt-12 grid gap-6 sm:grid-cols-2">
         {items.map((i) => (
           <div
