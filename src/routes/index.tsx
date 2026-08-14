@@ -1,8 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Check, Mail, Menu, Phone, X, MapPin } from "lucide-react";
-import founder from "@/assets/founder.jpg.asset.json";
-import stamps from "@/assets/stamps.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -170,7 +168,7 @@ function Hero() {
         <div className="reveal relative mx-auto w-full max-w-sm [animation-delay:150ms]">
           <div className="absolute inset-x-6 bottom-0 top-10 rounded-[2rem] surface-red opacity-70 blur-[2px]" />
           <img
-            src={founder.url}
+            src="/image-1.jpeg"
             alt="Findelis Kaarina Foustina, Managing Director of Findelis Accountants & Consultants CC"
             className="relative rounded-[2rem] object-cover shadow-elegant"
             loading="eager"
@@ -278,15 +276,6 @@ function Stamps() {
         Do you want a <span className="text-brand-red">stamp?</span>
       </h2>
       <div className="mt-3 h-1 w-20 surface-red rounded-full" />
-
-      <div className="mt-12 overflow-hidden rounded-[2rem] border border-border bg-white shadow-elegant">
-        <img
-          src={stamps.url}
-          alt="Company stamps: self-inking stamp with date for N$800 and standard company stamp without date for N$600"
-          className="h-auto w-full object-contain"
-          loading="lazy"
-        />
-      </div>
 
       <div className="mt-12 grid gap-6 sm:grid-cols-2">
         {items.map((i) => (
