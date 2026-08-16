@@ -1,6 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Check, Mail, Menu, Phone, X, MapPin } from "lucide-react";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -347,7 +353,32 @@ function Footer() {
         </nav>
       </div>
       <div className="border-t border-primary-foreground/15 py-6 text-center text-xs text-primary-foreground/60">
-        © {new Date().getFullYear()} Findelis Accountants &amp; Consultants CC. All rights reserved.
+        <p>© {new Date().getFullYear()} Findelis Accountants &amp; Consultants CC. All rights reserved.</p>
+        <p className="mt-2">
+          This application was developed by{" "}
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <button
+                type="button"
+                className="inline font-medium text-primary-foreground underline underline-offset-2 transition-colors hover:text-brand-red"
+              >
+                Saya Mubiana
+              </button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="center" side="top" sideOffset={6}>
+              <DropdownMenuItem asChild>
+                <a href="mailto:mubianasaya@gmail.com">
+                  <Mail /> mubianasaya@gmail.com
+                </a>
+              </DropdownMenuItem>
+              <DropdownMenuItem asChild>
+                <a href="tel:+264815580036">
+                  <Phone /> +264 81 558 0036
+                </a>
+              </DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
+        </p>
       </div>
     </footer>
   );
